@@ -1,8 +1,8 @@
 {
  "format": "snapprompt-feed",
  "format_version": 1,
- "feed_version": 2,
- "updated_at": "2026-11-19",
+ "feed_version": 3,
+ "updated_at": "2026-11-26",
  "commands": [
   {
    "id": "feed_toy_figure_box",
@@ -375,6 +375,78 @@
    "is_popular": false,
    "added_on": "2026-11-19",
    "trend_note": "AI snow globe mini-me, TikTok holiday formats building Nov-Dec 2026"
+  },
+  {
+   "id": "feed_game_key_art",
+   "name": "/GameKeyArt",
+   "title_en": "Game Cover Art Me",
+   "title_bn": "গেম কভার আর্টে আমি",
+   "category_id": "creative_effects",
+   "description_en": "Your photo as bold open-world video game cover art",
+   "description_bn": "আপনার ছবি ঝকঝকে ওপেন-ওয়ার্ল্ড ভিডিও গেমের কভার আর্টের মতো",
+   "prompt_en": "Redraw the person as the hero of an original open-world video game cover illustration: crisp painted digital-art style with clean outlines, saturated sunset colours of pink, orange and teal, palm trees, a beach-side city skyline and a glossy sports car softly in the background. Keep their face, hairstyle, skin tone and clothing clearly recognisable, give them a confident pose, and frame it like a 4:5 promo poster. Do not add any game title, logo, brand name or real character. Keep every person's face, facial structure, features, natural skin tone and identity exactly the same; do not beautify, reshape or replace the face. Keep the original composition and keep the main subject clearly recognisable.",
+   "prompt_bn": "ব্যক্তিকে একটি নিজস্ব ওপেন-ওয়ার্ল্ড ভিডিও গেমের কভার ইলাস্ট্রেশনের নায়ক হিসেবে আঁকুন: পরিষ্কার আউটলাইনসহ ঝকঝকে পেইন্টেড ডিজিটাল আর্ট স্টাইল, গোলাপি, কমলা আর টিল রঙের সূর্যাস্তের আভা, পাম গাছ, সমুদ্রতীরের শহরের স্কাইলাইন আর পেছনে হালকা করে একটা চকচকে স্পোর্টস কার। তার মুখ, চুলের স্টাইল, গায়ের রং আর পোশাক যেন পরিষ্কার চেনা যায়, ভঙ্গিটা আত্মবিশ্বাসী রাখুন, আর ৪:৫ মাপের প্রোমো পোস্টারের মতো ফ্রেম করুন। কোনো গেমের নাম, লোগো, ব্র্যান্ড বা আসল কোনো চরিত্র যোগ করবেন না। প্রত্যেক মানুষের মুখ, মুখের গঠন, বৈশিষ্ট্য, স্বাভাবিক ত্বকের রং ও পরিচয় হুবহু একই রাখুন; মুখ সুন্দর করা, আকৃতি বদলানো বা প্রতিস্থাপন করবেন না। মূল কম্পোজিশন বজায় রাখুন এবং মূল বিষয় যেন স্পষ্টভাবে চেনা যায়।",
+   "instruction_en": "Redraw the person as the hero of an original open-world video game cover illustration: crisp painted digital-art style with clean outlines, saturated sunset colours of pink, orange and teal, palm trees, a beach-side city skyline and a glossy sports car softly in the background. Keep their face, hairstyle, skin tone and clothing clearly recognisable, give them a confident pose, and frame it like a 4:5 promo poster. Do not add any game title, logo, brand name or real character.",
+   "instruction_bn": "ব্যক্তিকে একটি নিজস্ব ওপেন-ওয়ার্ল্ড ভিডিও গেমের কভার ইলাস্ট্রেশনের নায়ক হিসেবে আঁকুন: পরিষ্কার আউটলাইনসহ ঝকঝকে পেইন্টেড ডিজিটাল আর্ট স্টাইল, গোলাপি, কমলা আর টিল রঙের সূর্যাস্তের আভা, পাম গাছ, সমুদ্রতীরের শহরের স্কাইলাইন আর পেছনে হালকা করে একটা চকচকে স্পোর্টস কার। তার মুখ, চুলের স্টাইল, গায়ের রং আর পোশাক যেন পরিষ্কার চেনা যায়, ভঙ্গিটা আত্মবিশ্বাসী রাখুন, আর ৪:৫ মাপের প্রোমো পোস্টারের মতো ফ্রেম করুন। কোনো গেমের নাম, লোগো, ব্র্যান্ড বা আসল কোনো চরিত্র যোগ করবেন না।",
+   "tags": [
+    "game art",
+    "poster",
+    "illustration",
+    "sunset",
+    "trend"
+   ],
+   "identity_sensitive": true,
+   "is_popular": false,
+   "added_on": "2026-11-26",
+   "trend_note": "Video-game cover-art selfie (GTA 6-style trend) with Gemini/ChatGPT, Instagram, ~20-23 Nov 2026; brand-free version"
+  },
+  {
+   "id": "feed_christmas_fireside",
+   "name": "/ChristmasFireside",
+   "title_en": "Cozy Christmas Portrait",
+   "title_bn": "আরামদায়ক ক্রিসমাস পোর্ট্রেট",
+   "category_id": "social_media",
+   "description_en": "Your selfie as a warm fireside Christmas portrait",
+   "description_bn": "আপনার সেলফি উষ্ণ ফায়ারপ্লেসের পাশে ক্রিসমাস পোর্ট্রেট",
+   "prompt_en": "Turn this selfie into a warm, realistic Christmas portrait: place the person in a cosy living room beside a glowing fireplace and a decorated tree with soft golden lights, dressed in a knitted winter sweater, holding a mug of hot chocolate. Keep their face, hair, skin tone and expression exactly the same, use soft warm light on the face with gentle bokeh behind, and make it look like a natural photo from a holiday shoot. Keep every person's face, facial structure, features, natural skin tone and identity exactly the same; do not beautify, reshape or replace the face. Keep the main subject sharp and well placed inside the frame, with no important part cropped out.",
+   "prompt_bn": "এই সেলফিটাকে উষ্ণ, বাস্তবসম্মত একটি ক্রিসমাস পোর্ট্রেটে বদলে দিন: ব্যক্তিকে একটা আরামদায়ক বসার ঘরে জ্বলন্ত ফায়ারপ্লেস আর নরম সোনালি আলোয় সাজানো ক্রিসমাস ট্রির পাশে বসান, গায়ে উলের শীতের সোয়েটার, হাতে এক মগ গরম চকলেট। তার মুখ, চুল, গায়ের রং আর অভিব্যক্তি হুবহু একই রাখুন, মুখে নরম উষ্ণ আলো দিন আর পেছনটা হালকা ঝাপসা রাখুন, যেন ছুটির দিনের ফটোশুটের স্বাভাবিক একটা ছবি মনে হয়। প্রত্যেক মানুষের মুখ, মুখের গঠন, বৈশিষ্ট্য, স্বাভাবিক ত্বকের রং ও পরিচয় হুবহু একই রাখুন; মুখ সুন্দর করা, আকৃতি বদলানো বা প্রতিস্থাপন করবেন না। মূল বিষয় শার্প ও ফ্রেমের ভেতরে ভালো জায়গায় রাখুন; কোনো গুরুত্বপূর্ণ অংশ যেন কাটা না পড়ে।",
+   "instruction_en": "Turn this selfie into a warm, realistic Christmas portrait: place the person in a cosy living room beside a glowing fireplace and a decorated tree with soft golden lights, dressed in a knitted winter sweater, holding a mug of hot chocolate. Keep their face, hair, skin tone and expression exactly the same, use soft warm light on the face with gentle bokeh behind, and make it look like a natural photo from a holiday shoot.",
+   "instruction_bn": "এই সেলফিটাকে উষ্ণ, বাস্তবসম্মত একটি ক্রিসমাস পোর্ট্রেটে বদলে দিন: ব্যক্তিকে একটা আরামদায়ক বসার ঘরে জ্বলন্ত ফায়ারপ্লেস আর নরম সোনালি আলোয় সাজানো ক্রিসমাস ট্রির পাশে বসান, গায়ে উলের শীতের সোয়েটার, হাতে এক মগ গরম চকলেট। তার মুখ, চুল, গায়ের রং আর অভিব্যক্তি হুবহু একই রাখুন, মুখে নরম উষ্ণ আলো দিন আর পেছনটা হালকা ঝাপসা রাখুন, যেন ছুটির দিনের ফটোশুটের স্বাভাবিক একটা ছবি মনে হয়।",
+   "tags": [
+    "christmas",
+    "holiday",
+    "cozy",
+    "portrait",
+    "winter"
+   ],
+   "identity_sensitive": true,
+   "is_popular": false,
+   "added_on": "2026-11-26",
+   "trend_note": "AI Christmas selfie portrait trend (ChatGPT Images / Gemini), round-ups late Nov 2026, TikTok & Reels holiday formats"
+  },
+  {
+   "id": "feed_autumn_pfp",
+   "name": "/AutumnPfp",
+   "title_en": "Cozy Autumn Profile Pic",
+   "title_bn": "হেমন্তের প্রোফাইল ছবি",
+   "category_id": "social_media",
+   "description_en": "A warm autumn-themed profile picture from your photo",
+   "description_bn": "আপনার ছবি থেকে উষ্ণ হেমন্ত-থিমের প্রোফাইল ছবি",
+   "prompt_en": "Make a square profile picture of the person in a cosy autumn setting: falling orange and red leaves, a soft knitted scarf, pumpkins and a basket of apples nearby, warm late-afternoon sunlight and a slightly retro flash-photo feel. Keep their face, hair and expression unchanged and centred in the frame, with the head and shoulders clearly visible so it reads well as a small round profile icon. Keep every person's face, facial structure, features, natural skin tone and identity exactly the same; do not beautify, reshape or replace the face. Keep the main subject sharp and well placed inside the frame, with no important part cropped out.",
+   "prompt_bn": "ব্যক্তির একটা বর্গাকার প্রোফাইল ছবি বানান আরামদায়ক হেমন্তের পরিবেশে: চারপাশে ঝরে পড়া কমলা আর লাল পাতা, গলায় নরম উলের মাফলার, পাশে কয়েকটা মিষ্টিকুমড়া আর এক ঝুড়ি আপেল, বিকেলের উষ্ণ রোদ আর হালকা রেট্রো ফ্ল্যাশ-ছবির ভাব। তার মুখ, চুল আর অভিব্যক্তি একদম আগের মতো রেখে ফ্রেমের মাঝখানে রাখুন, মাথা আর কাঁধ যেন পরিষ্কার দেখা যায়, যাতে ছোট গোল প্রোফাইল আইকনেও ভালো লাগে। প্রত্যেক মানুষের মুখ, মুখের গঠন, বৈশিষ্ট্য, স্বাভাবিক ত্বকের রং ও পরিচয় হুবহু একই রাখুন; মুখ সুন্দর করা, আকৃতি বদলানো বা প্রতিস্থাপন করবেন না। মূল বিষয় শার্প ও ফ্রেমের ভেতরে ভালো জায়গায় রাখুন; কোনো গুরুত্বপূর্ণ অংশ যেন কাটা না পড়ে।",
+   "instruction_en": "Make a square profile picture of the person in a cosy autumn setting: falling orange and red leaves, a soft knitted scarf, pumpkins and a basket of apples nearby, warm late-afternoon sunlight and a slightly retro flash-photo feel. Keep their face, hair and expression unchanged and centred in the frame, with the head and shoulders clearly visible so it reads well as a small round profile icon.",
+   "instruction_bn": "ব্যক্তির একটা বর্গাকার প্রোফাইল ছবি বানান আরামদায়ক হেমন্তের পরিবেশে: চারপাশে ঝরে পড়া কমলা আর লাল পাতা, গলায় নরম উলের মাফলার, পাশে কয়েকটা মিষ্টিকুমড়া আর এক ঝুড়ি আপেল, বিকেলের উষ্ণ রোদ আর হালকা রেট্রো ফ্ল্যাশ-ছবির ভাব। তার মুখ, চুল আর অভিব্যক্তি একদম আগের মতো রেখে ফ্রেমের মাঝখানে রাখুন, মাথা আর কাঁধ যেন পরিষ্কার দেখা যায়, যাতে ছোট গোল প্রোফাইল আইকনেও ভালো লাগে।",
+   "tags": [
+    "autumn",
+    "profile picture",
+    "pfp",
+    "cozy",
+    "fall"
+   ],
+   "identity_sensitive": true,
+   "is_popular": false,
+   "added_on": "2026-11-26",
+   "trend_note": "Thanksgiving / autumn PFP trend on TikTok, returned early Nov 2026, peaks Thanksgiving week (26 Nov 2026)"
   }
  ]
 }
