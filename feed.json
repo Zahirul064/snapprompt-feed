@@ -1,8 +1,8 @@
 {
  "format": "snapprompt-feed",
  "format_version": 1,
- "feed_version": 3,
- "updated_at": "2026-11-26",
+ "feed_version": 4,
+ "updated_at": "2026-12-03",
  "commands": [
   {
    "id": "feed_toy_figure_box",
@@ -447,6 +447,78 @@
    "is_popular": false,
    "added_on": "2026-11-26",
    "trend_note": "Thanksgiving / autumn PFP trend on TikTok, returned early Nov 2026, peaks Thanksgiving week (26 Nov 2026)"
+  },
+  {
+   "id": "feed_snow_triptych",
+   "name": "/SnowTriptych",
+   "title_en": "Snow Photoshoot Triptych",
+   "title_bn": "তুষারে তিন ফ্রেমের ফটোশুট",
+   "category_id": "social_media",
+   "description_en": "Turns one photo into a three-frame winter snow photoshoot",
+   "description_bn": "একটা ছবি থেকে তিন ফ্রেমের শীতের তুষার ফটোশুট",
+   "prompt_en": "Create a tall 9:16 image made of three stacked frames of the same person in a snowy winter scene: a full-length shot walking through softly falling snow, a waist-up shot in a warm coat and scarf, and a close-up with snowflakes on the hair and lashes. Use soft, cool daylight, gentle film grain and a calm, cinematic mood. Keep the person's face, hairstyle and expression exactly as in the original photo in all three frames. Keep every person's face, facial structure, features, natural skin tone and identity exactly the same; do not beautify, reshape or replace the face. Keep the main subject sharp and well placed inside the frame, with no important part cropped out.",
+   "prompt_bn": "একই ব্যক্তির তুষারঢাকা শীতের দৃশ্যে ওপর-নিচে তিনটা ফ্রেম মিলিয়ে একটা লম্বা ৯:১৬ ছবি বানান: প্রথমটায় হালকা তুষারপাতের মধ্যে হেঁটে যাওয়া পুরো শরীরের ছবি, দ্বিতীয়টায় গরম কোট আর মাফলার পরা কোমর পর্যন্ত ছবি, আর তৃতীয়টায় চুল ও চোখের পাপড়িতে তুষারকণা লেগে থাকা ক্লোজ-আপ। নরম ঠান্ডা দিনের আলো, হালকা ফিল্ম গ্রেইন আর শান্ত সিনেমাটিক ভাব রাখুন। তিনটা ফ্রেমেই ব্যক্তির মুখ, চুলের স্টাইল আর অভিব্যক্তি মূল ছবির মতো হুবহু রাখুন। প্রত্যেক মানুষের মুখ, মুখের গঠন, বৈশিষ্ট্য, স্বাভাবিক ত্বকের রং ও পরিচয় হুবহু একই রাখুন; মুখ সুন্দর করা, আকৃতি বদলানো বা প্রতিস্থাপন করবেন না। মূল বিষয় শার্প ও ফ্রেমের ভেতরে ভালো জায়গায় রাখুন; কোনো গুরুত্বপূর্ণ অংশ যেন কাটা না পড়ে।",
+   "instruction_en": "Create a tall 9:16 image made of three stacked frames of the same person in a snowy winter scene: a full-length shot walking through softly falling snow, a waist-up shot in a warm coat and scarf, and a close-up with snowflakes on the hair and lashes. Use soft, cool daylight, gentle film grain and a calm, cinematic mood. Keep the person's face, hairstyle and expression exactly as in the original photo in all three frames.",
+   "instruction_bn": "একই ব্যক্তির তুষারঢাকা শীতের দৃশ্যে ওপর-নিচে তিনটা ফ্রেম মিলিয়ে একটা লম্বা ৯:১৬ ছবি বানান: প্রথমটায় হালকা তুষারপাতের মধ্যে হেঁটে যাওয়া পুরো শরীরের ছবি, দ্বিতীয়টায় গরম কোট আর মাফলার পরা কোমর পর্যন্ত ছবি, আর তৃতীয়টায় চুল ও চোখের পাপড়িতে তুষারকণা লেগে থাকা ক্লোজ-আপ। নরম ঠান্ডা দিনের আলো, হালকা ফিল্ম গ্রেইন আর শান্ত সিনেমাটিক ভাব রাখুন। তিনটা ফ্রেমেই ব্যক্তির মুখ, চুলের স্টাইল আর অভিব্যক্তি মূল ছবির মতো হুবহু রাখুন।",
+   "tags": [
+    "snow",
+    "winter",
+    "triptych",
+    "cinematic",
+    "three frames"
+   ],
+   "identity_sensitive": true,
+   "is_popular": false,
+   "added_on": "2026-12-03",
+   "trend_note": "AI snow photoshoot / 3-frame snow triptych from a selfie (Gemini, ChatGPT), back on TikTok & Instagram late Nov 2026"
+  },
+  {
+   "id": "feed_photo_booth_strip",
+   "name": "/PhotoBoothStrip",
+   "title_en": "Photo Booth Strip",
+   "title_bn": "ফটো বুথ স্ট্রিপ",
+   "category_id": "creative_effects",
+   "description_en": "A classic black-and-white photo booth strip with four poses",
+   "description_bn": "চারটা ভঙ্গিতে ক্লাসিক সাদা-কালো ফটো বুথ স্ট্রিপ",
+   "prompt_en": "Turn the photo into a vertical black-and-white photo booth strip with four small frames stacked one above the other, separated by thin white borders. Show the same person in four playful, natural poses: smiling at the camera, laughing, looking to the side, and a cheerful wave. Add the flat flash light, slight grain and soft contrast of an old photo booth print, with a few winter fairy lights softly blurred in the background. Keep the person's face and features the same in every frame. Keep every person's face, facial structure, features, natural skin tone and identity exactly the same; do not beautify, reshape or replace the face. Keep the original composition and keep the main subject clearly recognisable.",
+   "prompt_bn": "ছবিটাকে লম্বালম্বি একটা সাদা-কালো ফটো বুথ স্ট্রিপে রূপ দিন, যেখানে চারটা ছোট ফ্রেম ওপর-নিচে সাজানো থাকবে আর মাঝে সরু সাদা বর্ডার থাকবে। চার ফ্রেমে একই ব্যক্তিকে চারটা মজার, স্বাভাবিক ভঙ্গিতে দেখান: ক্যামেরার দিকে তাকিয়ে হাসি, খিলখিল করে হাসা, পাশে তাকানো আর হাসিমুখে হাত নাড়া। পুরোনো ফটো বুথ প্রিন্টের মতো সমান ফ্ল্যাশের আলো, হালকা গ্রেইন আর নরম কনট্রাস্ট দিন, পেছনে ঝাপসাভাবে কয়েকটা শীতের মরিচবাতি রাখুন। প্রতিটা ফ্রেমে ব্যক্তির মুখ আর চেহারা একই রাখুন। প্রত্যেক মানুষের মুখ, মুখের গঠন, বৈশিষ্ট্য, স্বাভাবিক ত্বকের রং ও পরিচয় হুবহু একই রাখুন; মুখ সুন্দর করা, আকৃতি বদলানো বা প্রতিস্থাপন করবেন না। মূল কম্পোজিশন বজায় রাখুন এবং মূল বিষয় যেন স্পষ্টভাবে চেনা যায়।",
+   "instruction_en": "Turn the photo into a vertical black-and-white photo booth strip with four small frames stacked one above the other, separated by thin white borders. Show the same person in four playful, natural poses: smiling at the camera, laughing, looking to the side, and a cheerful wave. Add the flat flash light, slight grain and soft contrast of an old photo booth print, with a few winter fairy lights softly blurred in the background. Keep the person's face and features the same in every frame.",
+   "instruction_bn": "ছবিটাকে লম্বালম্বি একটা সাদা-কালো ফটো বুথ স্ট্রিপে রূপ দিন, যেখানে চারটা ছোট ফ্রেম ওপর-নিচে সাজানো থাকবে আর মাঝে সরু সাদা বর্ডার থাকবে। চার ফ্রেমে একই ব্যক্তিকে চারটা মজার, স্বাভাবিক ভঙ্গিতে দেখান: ক্যামেরার দিকে তাকিয়ে হাসি, খিলখিল করে হাসা, পাশে তাকানো আর হাসিমুখে হাত নাড়া। পুরোনো ফটো বুথ প্রিন্টের মতো সমান ফ্ল্যাশের আলো, হালকা গ্রেইন আর নরম কনট্রাস্ট দিন, পেছনে ঝাপসাভাবে কয়েকটা শীতের মরিচবাতি রাখুন। প্রতিটা ফ্রেমে ব্যক্তির মুখ আর চেহারা একই রাখুন।",
+   "tags": [
+    "photo booth",
+    "black and white",
+    "film strip",
+    "retro",
+    "holiday"
+   ],
+   "identity_sensitive": true,
+   "is_popular": false,
+   "added_on": "2026-12-03",
+   "trend_note": "Christmas photo-booth strip trend on TikTok (from 7 Nov 2026, #photoboothtrend), recreated with Gemini/ChatGPT"
+  },
+  {
+   "id": "feed_green_light_portrait",
+   "name": "/GreenLightPortrait",
+   "title_en": "Green Light Portrait",
+   "title_bn": "সবুজ আলোর পোর্ট্রেট",
+   "category_id": "creative_effects",
+   "description_en": "A moody three-panel close-up portrait lit by thin green light",
+   "description_bn": "সরু সবুজ আলোয় তিন প্যানেলের রহস্যময় ক্লোজ-আপ পোর্ট্রেট",
+   "prompt_en": "Create a tall 9:16 image with three stacked panels of the same person against a dark background: an eye-level close-up of the eyes, the face turned three-quarters to the side, and a close-up of the lower face and smile. Light each panel with thin, soft beams of deep green light cutting across the face, with rich shadows and a sleek, editorial mood. Keep the person's real face, skin tone and features unchanged in all panels. Keep every person's face, facial structure, features, natural skin tone and identity exactly the same; do not beautify, reshape or replace the face. Keep the original composition and keep the main subject clearly recognisable.",
+   "prompt_bn": "অন্ধকার ব্যাকগ্রাউন্ডে একই ব্যক্তির ওপর-নিচে তিনটা প্যানেল নিয়ে একটা লম্বা ৯:১৬ ছবি বানান: প্রথমটায় চোখের ক্লোজ-আপ, দ্বিতীয়টায় একপাশে তিন-চতুর্থাংশ ঘোরানো মুখ, আর তৃতীয়টায় মুখের নিচের অংশ ও হাসির ক্লোজ-আপ। প্রতিটা প্যানেলে মুখের ওপর দিয়ে গাঢ় সবুজ আলোর সরু, নরম রেখা ফেলুন, সাথে গভীর ছায়া আর ঝকঝকে এডিটোরিয়াল ভাব রাখুন। সব প্যানেলে ব্যক্তির আসল মুখ, গায়ের রং আর চেহারা একদম অপরিবর্তিত রাখুন। প্রত্যেক মানুষের মুখ, মুখের গঠন, বৈশিষ্ট্য, স্বাভাবিক ত্বকের রং ও পরিচয় হুবহু একই রাখুন; মুখ সুন্দর করা, আকৃতি বদলানো বা প্রতিস্থাপন করবেন না। মূল কম্পোজিশন বজায় রাখুন এবং মূল বিষয় যেন স্পষ্টভাবে চেনা যায়।",
+   "instruction_en": "Create a tall 9:16 image with three stacked panels of the same person against a dark background: an eye-level close-up of the eyes, the face turned three-quarters to the side, and a close-up of the lower face and smile. Light each panel with thin, soft beams of deep green light cutting across the face, with rich shadows and a sleek, editorial mood. Keep the person's real face, skin tone and features unchanged in all panels.",
+   "instruction_bn": "অন্ধকার ব্যাকগ্রাউন্ডে একই ব্যক্তির ওপর-নিচে তিনটা প্যানেল নিয়ে একটা লম্বা ৯:১৬ ছবি বানান: প্রথমটায় চোখের ক্লোজ-আপ, দ্বিতীয়টায় একপাশে তিন-চতুর্থাংশ ঘোরানো মুখ, আর তৃতীয়টায় মুখের নিচের অংশ ও হাসির ক্লোজ-আপ। প্রতিটা প্যানেলে মুখের ওপর দিয়ে গাঢ় সবুজ আলোর সরু, নরম রেখা ফেলুন, সাথে গভীর ছায়া আর ঝকঝকে এডিটোরিয়াল ভাব রাখুন। সব প্যানেলে ব্যক্তির আসল মুখ, গায়ের রং আর চেহারা একদম অপরিবর্তিত রাখুন।",
+   "tags": [
+    "green light",
+    "three panel",
+    "moody",
+    "editorial",
+    "close-up"
+   ],
+   "identity_sensitive": true,
+   "is_popular": false,
+   "added_on": "2026-12-03",
+   "trend_note": "Green light 3-panel portrait trend, CapCut/Hypic template spreading on TikTok from 21-26 Nov 2026"
   }
  ]
 }
