@@ -1,8 +1,8 @@
 {
  "format": "snapprompt-feed",
  "format_version": 1,
- "feed_version": 4,
- "updated_at": "2026-12-03",
+ "feed_version": 5,
+ "updated_at": "2026-12-10",
  "commands": [
   {
    "id": "feed_toy_figure_box",
@@ -519,6 +519,126 @@
    "is_popular": false,
    "added_on": "2026-12-03",
    "trend_note": "Green light 3-panel portrait trend, CapCut/Hypic template spreading on TikTok from 21-26 Nov 2026"
+  },
+  {
+   "id": "feed_heart_frame_portrait",
+   "name": "/HeartFramePortrait",
+   "title_en": "Heart Frame Portrait",
+   "title_bn": "হার্ট ফ্রেম পোর্ট্রেট",
+   "category_id": "creative_effects",
+   "description_en": "Black-and-white close-up with heart hands around one eye and a few colour accents",
+   "description_bn": "এক চোখের চারপাশে হাতে হার্ট বানানো সাদা-কালো ক্লোজ-আপ, সাথে হালকা রঙের ছোঁয়া",
+   "prompt_en": "Turn this selfie into a close-up beauty portrait in black and white: the person's hands gently form a heart shape around one eye, framing it. Keep only the iris of that eye, the lips and the fingernails in natural colour, and leave everything else in soft, clean monochrome with smooth studio light and a plain background. Keep the person's real face, features and expression exactly the same, with natural skin texture. Keep every person's face, facial structure, features, natural skin tone and identity exactly the same; do not beautify, reshape or replace the face. Keep the original composition and keep the main subject clearly recognisable.",
+   "prompt_bn": "এই সেলফিটাকে সাদা-কালো একটা ক্লোজ-আপ বিউটি পোর্ট্রেটে বদলে দিন: ব্যক্তির দুই হাত আলতো করে এক চোখের চারপাশে হার্টের আকার বানিয়ে চোখটাকে ফ্রেম করবে। শুধু ওই চোখের মণি, ঠোঁট আর হাতের নখ স্বাভাবিক রঙে রাখুন, বাকি সবকিছু নরম, পরিষ্কার সাদা-কালোতে রাখুন, সাথে মসৃণ স্টুডিও আলো আর সাদামাটা ব্যাকগ্রাউন্ড। ব্যক্তির আসল মুখ, চেহারা আর এক্সপ্রেশন একদম আগের মতো রাখুন, ত্বকের টেক্সচার স্বাভাবিক রাখুন। প্রত্যেক মানুষের মুখ, মুখের গঠন, বৈশিষ্ট্য, স্বাভাবিক ত্বকের রং ও পরিচয় হুবহু একই রাখুন; মুখ সুন্দর করা, আকৃতি বদলানো বা প্রতিস্থাপন করবেন না। মূল কম্পোজিশন বজায় রাখুন এবং মূল বিষয় যেন স্পষ্টভাবে চেনা যায়।",
+   "instruction_en": "Turn this selfie into a close-up beauty portrait in black and white: the person's hands gently form a heart shape around one eye, framing it. Keep only the iris of that eye, the lips and the fingernails in natural colour, and leave everything else in soft, clean monochrome with smooth studio light and a plain background. Keep the person's real face, features and expression exactly the same, with natural skin texture.",
+   "instruction_bn": "এই সেলফিটাকে সাদা-কালো একটা ক্লোজ-আপ বিউটি পোর্ট্রেটে বদলে দিন: ব্যক্তির দুই হাত আলতো করে এক চোখের চারপাশে হার্টের আকার বানিয়ে চোখটাকে ফ্রেম করবে। শুধু ওই চোখের মণি, ঠোঁট আর হাতের নখ স্বাভাবিক রঙে রাখুন, বাকি সবকিছু নরম, পরিষ্কার সাদা-কালোতে রাখুন, সাথে মসৃণ স্টুডিও আলো আর সাদামাটা ব্যাকগ্রাউন্ড। ব্যক্তির আসল মুখ, চেহারা আর এক্সপ্রেশন একদম আগের মতো রাখুন, ত্বকের টেক্সচার স্বাভাবিক রাখুন।",
+   "tags": [
+    "heart hands",
+    "black and white",
+    "selective color",
+    "close-up",
+    "beauty"
+   ],
+   "identity_sensitive": true,
+   "is_popular": false,
+   "added_on": "2026-12-10",
+   "trend_note": "Heart Frame Portrait trend, new on TikTok from 27 Nov 2026 (jumponthetrend.app, media.io template 3 Dec)"
+  },
+  {
+   "id": "feed_nineties_christmas_morning",
+   "name": "/NinetiesChristmasMorning",
+   "title_en": "90s Christmas Morning",
+   "title_bn": "৯০-এর দশকের বড়দিনের সকাল",
+   "category_id": "creative_effects",
+   "description_en": "A candid 1990s film-camera photo on Christmas morning by the tree",
+   "description_bn": "বড়দিনের সকালে গাছের পাশে ১৯৯০-এর দশকের ফিল্ম ক্যামেরার মতো ক্যান্ডিড ছবি",
+   "prompt_en": "Make this photo look like a candid snapshot taken on a 1990s film camera on Christmas morning: the person sits on the carpet near a decorated tree with colourful old-style bulb lights, wearing cosy red pyjamas, surrounded by wrapped gifts and torn wrapping paper. Use a slightly overexposed on-camera flash, warm faded colours, soft film grain and a small orange date stamp in the corner. Keep the person's face, hair and expression exactly as in the original photo. Keep every person's face, facial structure, features, natural skin tone and identity exactly the same; do not beautify, reshape or replace the face. Keep the original composition and keep the main subject clearly recognisable.",
+   "prompt_bn": "এই ছবিটাকে এমন করুন যেন বড়দিনের সকালে ১৯৯০-এর দশকের ফিল্ম ক্যামেরায় তোলা একটা ক্যান্ডিড ছবি: ব্যক্তি রঙিন পুরোনো ধাঁচের বাতি দিয়ে সাজানো ক্রিসমাস ট্রির পাশে কার্পেটে বসে আছেন, পরনে আরামদায়ক লাল পায়জামা, চারপাশে মোড়ানো উপহার আর ছেঁড়া র‍্যাপিং পেপার। ক্যামেরার ফ্ল্যাশে একটু বেশি আলো, উষ্ণ ফিকে রং, নরম ফিল্ম গ্রেইন আর কোণায় ছোট কমলা রঙের তারিখ দিন। ব্যক্তির মুখ, চুল আর এক্সপ্রেশন মূল ছবির মতোই রাখুন। প্রত্যেক মানুষের মুখ, মুখের গঠন, বৈশিষ্ট্য, স্বাভাবিক ত্বকের রং ও পরিচয় হুবহু একই রাখুন; মুখ সুন্দর করা, আকৃতি বদলানো বা প্রতিস্থাপন করবেন না। মূল কম্পোজিশন বজায় রাখুন এবং মূল বিষয় যেন স্পষ্টভাবে চেনা যায়।",
+   "instruction_en": "Make this photo look like a candid snapshot taken on a 1990s film camera on Christmas morning: the person sits on the carpet near a decorated tree with colourful old-style bulb lights, wearing cosy red pyjamas, surrounded by wrapped gifts and torn wrapping paper. Use a slightly overexposed on-camera flash, warm faded colours, soft film grain and a small orange date stamp in the corner. Keep the person's face, hair and expression exactly as in the original photo.",
+   "instruction_bn": "এই ছবিটাকে এমন করুন যেন বড়দিনের সকালে ১৯৯০-এর দশকের ফিল্ম ক্যামেরায় তোলা একটা ক্যান্ডিড ছবি: ব্যক্তি রঙিন পুরোনো ধাঁচের বাতি দিয়ে সাজানো ক্রিসমাস ট্রির পাশে কার্পেটে বসে আছেন, পরনে আরামদায়ক লাল পায়জামা, চারপাশে মোড়ানো উপহার আর ছেঁড়া র‍্যাপিং পেপার। ক্যামেরার ফ্ল্যাশে একটু বেশি আলো, উষ্ণ ফিকে রং, নরম ফিল্ম গ্রেইন আর কোণায় ছোট কমলা রঙের তারিখ দিন। ব্যক্তির মুখ, চুল আর এক্সপ্রেশন মূল ছবির মতোই রাখুন।",
+   "tags": [
+    "christmas",
+    "90s",
+    "film",
+    "flash",
+    "nostalgia"
+   ],
+   "identity_sensitive": true,
+   "is_popular": false,
+   "added_on": "2026-12-10",
+   "trend_note": "90s Christmas morning look, in nanopotato.ai weekly top trends (26 Nov 2026) and 90s Christmas photoshoot round-ups (photoaistudio, updated 30 Nov)"
+  },
+  {
+   "id": "feed_christmas_fit_check",
+   "name": "/ChristmasFitCheck",
+   "title_en": "Christmas Fit Check",
+   "title_bn": "ক্রিসমাস ফিট চেক",
+   "category_id": "social_media",
+   "description_en": "Full-length festive mirror selfie with a lit tree and fairy lights",
+   "description_bn": "আলো জ্বলা ক্রিসমাস ট্রি আর ফেয়ারি লাইটের সামনে পুরো শরীরের উৎসবমুখর আয়না সেলফি",
+   "prompt_en": "Turn this photo into a full-length mirror selfie for an outfit check: the person stands in front of a tall mirror holding a phone, wearing a stylish, modest party outfit in deep red, green or gold, in a cosy room with a lit Christmas tree and warm fairy lights reflected in the glass. Use soft warm indoor light, a natural relaxed pose and a clean vertical 4:5 frame. Keep the person's face, body shape, skin tone and hairstyle the same as in the original. Keep every person's face, facial structure, features, natural skin tone and identity exactly the same; do not beautify, reshape or replace the face. Keep the main subject sharp and well placed inside the frame, with no important part cropped out.",
+   "prompt_bn": "এই ছবিটাকে আউটফিট দেখানোর জন্য পুরো শরীরের একটা আয়না সেলফি বানান: ব্যক্তি লম্বা একটা আয়নার সামনে ফোন হাতে দাঁড়িয়ে আছেন, পরনে গাঢ় লাল, সবুজ বা সোনালি রঙের স্টাইলিশ, শালীন পার্টি পোশাক, আর আরামদায়ক ঘরে আলো জ্বলা ক্রিসমাস ট্রি ও উষ্ণ ফেয়ারি লাইট আয়নায় প্রতিফলিত হচ্ছে। নরম উষ্ণ ঘরের আলো, স্বাভাবিক সহজ ভঙ্গি আর পরিষ্কার লম্বালম্বি ৪:৫ ফ্রেম রাখুন। ব্যক্তির মুখ, শরীরের গঠন, গায়ের রং আর চুলের স্টাইল আগের মতোই রাখুন। প্রত্যেক মানুষের মুখ, মুখের গঠন, বৈশিষ্ট্য, স্বাভাবিক ত্বকের রং ও পরিচয় হুবহু একই রাখুন; মুখ সুন্দর করা, আকৃতি বদলানো বা প্রতিস্থাপন করবেন না। মূল বিষয় শার্প ও ফ্রেমের ভেতরে ভালো জায়গায় রাখুন; কোনো গুরুত্বপূর্ণ অংশ যেন কাটা না পড়ে।",
+   "instruction_en": "Turn this photo into a full-length mirror selfie for an outfit check: the person stands in front of a tall mirror holding a phone, wearing a stylish, modest party outfit in deep red, green or gold, in a cosy room with a lit Christmas tree and warm fairy lights reflected in the glass. Use soft warm indoor light, a natural relaxed pose and a clean vertical 4:5 frame. Keep the person's face, body shape, skin tone and hairstyle the same as in the original.",
+   "instruction_bn": "এই ছবিটাকে আউটফিট দেখানোর জন্য পুরো শরীরের একটা আয়না সেলফি বানান: ব্যক্তি লম্বা একটা আয়নার সামনে ফোন হাতে দাঁড়িয়ে আছেন, পরনে গাঢ় লাল, সবুজ বা সোনালি রঙের স্টাইলিশ, শালীন পার্টি পোশাক, আর আরামদায়ক ঘরে আলো জ্বলা ক্রিসমাস ট্রি ও উষ্ণ ফেয়ারি লাইট আয়নায় প্রতিফলিত হচ্ছে। নরম উষ্ণ ঘরের আলো, স্বাভাবিক সহজ ভঙ্গি আর পরিষ্কার লম্বালম্বি ৪:৫ ফ্রেম রাখুন। ব্যক্তির মুখ, শরীরের গঠন, গায়ের রং আর চুলের স্টাইল আগের মতোই রাখুন।",
+   "tags": [
+    "christmas",
+    "mirror selfie",
+    "outfit",
+    "fit check",
+    "festive"
+   ],
+   "identity_sensitive": true,
+   "is_popular": false,
+   "added_on": "2026-12-10",
+   "trend_note": "Christmas Eve fit check mirror selfie, nanopotato.ai weekly top trends (26 Nov 2026); glow mirror selfie style popular on Instagram (media.io)"
+  },
+  {
+   "id": "feed_snowy_porch_card",
+   "name": "/SnowyPorchCard",
+   "title_en": "Snowy Porch Holiday Card",
+   "title_bn": "বরফে ঢাকা বারান্দার শুভেচ্ছা কার্ড",
+   "category_id": "social_media",
+   "description_en": "A holiday-card style portrait on a snowy front porch with a wreath",
+   "description_bn": "রিথ ঝোলানো বরফে ঢাকা বারান্দায় শুভেচ্ছা কার্ডের মতো পোর্ট্রেট",
+   "prompt_en": "Place the person from this photo on the front porch of a cosy house covered in fresh snow, like a holiday greeting card: a green wreath with a red ribbon on the door, warm light glowing from the windows and soft snow falling. Dress them in a warm wool coat and a knitted scarf, with a friendly smile and a gentle evening blue-and-gold colour grade. Keep the person's face, skin tone and features exactly the same, and leave clear space at the top for a greeting. Keep every person's face, facial structure, features, natural skin tone and identity exactly the same; do not beautify, reshape or replace the face. Keep the main subject sharp and well placed inside the frame, with no important part cropped out.",
+   "prompt_bn": "এই ছবির ব্যক্তিকে নতুন বরফে ঢাকা একটা আরামদায়ক বাড়ির সামনের বারান্দায় বসান, ঠিক শুভেচ্ছা কার্ডের মতো: দরজায় লাল ফিতা বাঁধা সবুজ রিথ, জানালা দিয়ে উষ্ণ আলো আসছে আর হালকা বরফ পড়ছে। তাঁকে গরম উলের কোট আর উলের মাফলার পরান, মুখে আন্তরিক হাসি, আর সন্ধ্যার নীল-সোনালি নরম কালার গ্রেড দিন। ব্যক্তির মুখ, গায়ের রং আর চেহারা একদম একই রাখুন, আর ওপরে শুভেচ্ছা লেখার জন্য ফাঁকা জায়গা রাখুন। প্রত্যেক মানুষের মুখ, মুখের গঠন, বৈশিষ্ট্য, স্বাভাবিক ত্বকের রং ও পরিচয় হুবহু একই রাখুন; মুখ সুন্দর করা, আকৃতি বদলানো বা প্রতিস্থাপন করবেন না। মূল বিষয় শার্প ও ফ্রেমের ভেতরে ভালো জায়গায় রাখুন; কোনো গুরুত্বপূর্ণ অংশ যেন কাটা না পড়ে।",
+   "instruction_en": "Place the person from this photo on the front porch of a cosy house covered in fresh snow, like a holiday greeting card: a green wreath with a red ribbon on the door, warm light glowing from the windows and soft snow falling. Dress them in a warm wool coat and a knitted scarf, with a friendly smile and a gentle evening blue-and-gold colour grade. Keep the person's face, skin tone and features exactly the same, and leave clear space at the top for a greeting.",
+   "instruction_bn": "এই ছবির ব্যক্তিকে নতুন বরফে ঢাকা একটা আরামদায়ক বাড়ির সামনের বারান্দায় বসান, ঠিক শুভেচ্ছা কার্ডের মতো: দরজায় লাল ফিতা বাঁধা সবুজ রিথ, জানালা দিয়ে উষ্ণ আলো আসছে আর হালকা বরফ পড়ছে। তাঁকে গরম উলের কোট আর উলের মাফলার পরান, মুখে আন্তরিক হাসি, আর সন্ধ্যার নীল-সোনালি নরম কালার গ্রেড দিন। ব্যক্তির মুখ, গায়ের রং আর চেহারা একদম একই রাখুন, আর ওপরে শুভেচ্ছা লেখার জন্য ফাঁকা জায়গা রাখুন।",
+   "tags": [
+    "holiday card",
+    "snow",
+    "porch",
+    "winter",
+    "greeting"
+   ],
+   "identity_sensitive": true,
+   "is_popular": false,
+   "added_on": "2026-12-10",
+   "trend_note": "Christmas card on the porch look, nanopotato.ai weekly top trends (26 Nov 2026) and atlascloud.ai Christmas photo trend guide"
+  },
+  {
+   "id": "feed_zodiac_birthday",
+   "name": "/ZodiacBirthday",
+   "title_en": "Zodiac Birthday Portrait",
+   "title_bn": "রাশির জন্মদিনের পোর্ট্রেট",
+   "category_id": "social_media",
+   "description_en": "A birthday portrait styled in the colours and stars of your zodiac sign",
+   "description_bn": "আপনার রাশির রং আর তারামণ্ডল দিয়ে সাজানো জন্মদিনের পোর্ট্রেট",
+   "prompt_en": "Turn this photo into a glamorous birthday portrait themed on the zodiac sign I name (for example Sagittarius). Dress the person in an elegant, modest outfit in that sign's typical colours, set them against a deep night-sky backdrop with the sign's constellation drawn in fine glowing gold lines, and add a few metallic balloons and soft sparkles. Use flattering studio light and a celebratory mood. Keep the person's face, skin tone, hairstyle and expression exactly the same. Keep every person's face, facial structure, features, natural skin tone and identity exactly the same; do not beautify, reshape or replace the face. Keep the main subject sharp and well placed inside the frame, with no important part cropped out.",
+   "prompt_bn": "এই ছবিটাকে আমি যে রাশির নাম বলব (যেমন ধনু) সেই রাশির থিমে একটা জমকালো জন্মদিনের পোর্ট্রেটে বদলে দিন। ব্যক্তিকে ওই রাশির পরিচিত রঙে একটা সুন্দর, শালীন পোশাক পরান, পেছনে গাঢ় রাতের আকাশ রাখুন যেখানে রাশির তারামণ্ডল সূক্ষ্ম জ্বলজ্বলে সোনালি রেখায় আঁকা থাকবে, আর কয়েকটা মেটালিক বেলুন ও হালকা ঝিকিমিকি যোগ করুন। মানানসই স্টুডিও আলো আর উৎসবের আমেজ রাখুন। ব্যক্তির মুখ, গায়ের রং, চুলের স্টাইল আর এক্সপ্রেশন একদম একই রাখুন। প্রত্যেক মানুষের মুখ, মুখের গঠন, বৈশিষ্ট্য, স্বাভাবিক ত্বকের রং ও পরিচয় হুবহু একই রাখুন; মুখ সুন্দর করা, আকৃতি বদলানো বা প্রতিস্থাপন করবেন না। মূল বিষয় শার্প ও ফ্রেমের ভেতরে ভালো জায়গায় রাখুন; কোনো গুরুত্বপূর্ণ অংশ যেন কাটা না পড়ে।",
+   "instruction_en": "Turn this photo into a glamorous birthday portrait themed on the zodiac sign I name (for example Sagittarius). Dress the person in an elegant, modest outfit in that sign's typical colours, set them against a deep night-sky backdrop with the sign's constellation drawn in fine glowing gold lines, and add a few metallic balloons and soft sparkles. Use flattering studio light and a celebratory mood. Keep the person's face, skin tone, hairstyle and expression exactly the same.",
+   "instruction_bn": "এই ছবিটাকে আমি যে রাশির নাম বলব (যেমন ধনু) সেই রাশির থিমে একটা জমকালো জন্মদিনের পোর্ট্রেটে বদলে দিন। ব্যক্তিকে ওই রাশির পরিচিত রঙে একটা সুন্দর, শালীন পোশাক পরান, পেছনে গাঢ় রাতের আকাশ রাখুন যেখানে রাশির তারামণ্ডল সূক্ষ্ম জ্বলজ্বলে সোনালি রেখায় আঁকা থাকবে, আর কয়েকটা মেটালিক বেলুন ও হালকা ঝিকিমিকি যোগ করুন। মানানসই স্টুডিও আলো আর উৎসবের আমেজ রাখুন। ব্যক্তির মুখ, গায়ের রং, চুলের স্টাইল আর এক্সপ্রেশন একদম একই রাখুন।",
+   "tags": [
+    "birthday",
+    "zodiac",
+    "constellation",
+    "star sign",
+    "portrait"
+   ],
+   "identity_sensitive": true,
+   "is_popular": false,
+   "added_on": "2026-12-10",
+   "trend_note": "Zodiac birthday portrait trend (Sagittarius season), nanopotato.ai trending list and 2026 trend guide; zodiac selfie prompts on media.io"
   }
  ]
 }
