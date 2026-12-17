@@ -1,8 +1,8 @@
 {
  "format": "snapprompt-feed",
  "format_version": 1,
- "feed_version": 5,
- "updated_at": "2026-12-10",
+ "feed_version": 6,
+ "updated_at": "2026-12-17",
  "commands": [
   {
    "id": "feed_toy_figure_box",
@@ -639,6 +639,102 @@
    "is_popular": false,
    "added_on": "2026-12-10",
    "trend_note": "Zodiac birthday portrait trend (Sagittarius season), nanopotato.ai trending list and 2026 trend guide; zodiac selfie prompts on media.io"
+  },
+  {
+   "id": "feed_hello_2027",
+   "name": "/Hello2027Portrait",
+   "title_en": "Hello 2027 Portrait",
+   "title_bn": "হ্যালো ২০২৭ পোর্ট্রেট",
+   "category_id": "social_media",
+   "description_en": "A festive New Year portrait with glowing 2027 numbers and fireworks behind you",
+   "description_bn": "পেছনে জ্বলজ্বলে ২০২৭ সংখ্যা আর আতশবাজি দিয়ে নতুন বছরের উৎসবের পোর্ট্রেট",
+   "prompt_en": "Turn this photo into a celebratory New Year 2027 portrait. Place the person in front of a night sky with colourful fireworks, and add large glowing gold \"2027\" numbers floating behind them with a soft bokeh of warm lights. Give them a smart, modest party outfit in black and gold, add a little falling confetti, and light the face with warm, flattering light that matches the glow. Keep the person's face, skin tone, hairstyle and expression exactly the same. Keep every person's face, facial structure, features, natural skin tone and identity exactly the same; do not beautify, reshape or replace the face. Keep the main subject sharp and well placed inside the frame, with no important part cropped out.",
+   "prompt_bn": "এই ছবিটাকে নতুন বছর ২০২৭-এর একটা উৎসবমুখর পোর্ট্রেটে বদলে দিন। ব্যক্তির পেছনে রঙিন আতশবাজিসহ রাতের আকাশ রাখুন, আর তার পেছনে বড় করে সোনালি আলোয় জ্বলা \"2027\" সংখ্যা ভাসিয়ে দিন, সাথে উষ্ণ আলোর নরম বোকেহ। তাকে কালো-সোনালি রঙের একটা সুন্দর, শালীন পার্টি পোশাক পরান, হালকা কনফেটি ঝরতে দিন, আর মুখে ওই আভার সাথে মিলিয়ে উষ্ণ, মানানসই আলো দিন। ব্যক্তির মুখ, গায়ের রং, চুলের স্টাইল আর এক্সপ্রেশন একদম একই রাখুন। প্রত্যেক মানুষের মুখ, মুখের গঠন, বৈশিষ্ট্য, স্বাভাবিক ত্বকের রং ও পরিচয় হুবহু একই রাখুন; মুখ সুন্দর করা, আকৃতি বদলানো বা প্রতিস্থাপন করবেন না। মূল বিষয় শার্প ও ফ্রেমের ভেতরে ভালো জায়গায় রাখুন; কোনো গুরুত্বপূর্ণ অংশ যেন কাটা না পড়ে।",
+   "instruction_en": "Turn this photo into a celebratory New Year 2027 portrait. Place the person in front of a night sky with colourful fireworks, and add large glowing gold \"2027\" numbers floating behind them with a soft bokeh of warm lights. Give them a smart, modest party outfit in black and gold, add a little falling confetti, and light the face with warm, flattering light that matches the glow. Keep the person's face, skin tone, hairstyle and expression exactly the same.",
+   "instruction_bn": "এই ছবিটাকে নতুন বছর ২০২৭-এর একটা উৎসবমুখর পোর্ট্রেটে বদলে দিন। ব্যক্তির পেছনে রঙিন আতশবাজিসহ রাতের আকাশ রাখুন, আর তার পেছনে বড় করে সোনালি আলোয় জ্বলা \"2027\" সংখ্যা ভাসিয়ে দিন, সাথে উষ্ণ আলোর নরম বোকেহ। তাকে কালো-সোনালি রঙের একটা সুন্দর, শালীন পার্টি পোশাক পরান, হালকা কনফেটি ঝরতে দিন, আর মুখে ওই আভার সাথে মিলিয়ে উষ্ণ, মানানসই আলো দিন। ব্যক্তির মুখ, গায়ের রং, চুলের স্টাইল আর এক্সপ্রেশন একদম একই রাখুন।",
+   "tags": [
+    "new year",
+    "2027",
+    "fireworks",
+    "celebration",
+    "portrait"
+   ],
+   "identity_sensitive": true,
+   "is_popular": false,
+   "added_on": "2026-12-17",
+   "trend_note": "Goodbye 2026 / Hello 2027 New Year photo trend for Gemini and ChatGPT; promptwise.in (Dec 3), stackfindover New Year 2027 guide, myprmpt and latestaiprompts round-ups"
+  },
+  {
+   "id": "feed_night_rush_blur",
+   "name": "/NightRushBlur",
+   "title_en": "Night Rush Motion Blur",
+   "title_bn": "রাতের মোশন ব্লার",
+   "category_id": "creative_effects",
+   "description_en": "A flash-lit night photo with you sharp and the city lights streaking behind",
+   "description_bn": "ফ্ল্যাশের আলোয় আপনি স্পষ্ট, আর পেছনে শহরের আলো টানা রেখার মতো ছুটছে",
+   "prompt_en": "Edit this photo to look like a slow-shutter night shot taken with on-camera flash. Keep the person crisp and clearly lit by a bright direct flash, and turn the background into a busy city street at night where car lights, signs and passers-by become long colourful light streaks and soft motion blur. Add a slightly cool, cinematic colour grade and a little film grain. Keep the person's face, skin tone, hairstyle, outfit and expression exactly the same. Keep every person's face, facial structure, features, natural skin tone and identity exactly the same; do not beautify, reshape or replace the face. Keep the original composition and keep the main subject clearly recognisable.",
+   "prompt_bn": "এই ছবিটাকে এমনভাবে এডিট করুন যেন রাতে স্লো শাটারে ক্যামেরার ফ্ল্যাশ দিয়ে তোলা। ব্যক্তিকে উজ্জ্বল সরাসরি ফ্ল্যাশের আলোয় একদম স্পষ্ট রাখুন, আর পেছনটাকে রাতের ব্যস্ত শহরের রাস্তা বানিয়ে দিন যেখানে গাড়ির আলো, সাইনবোর্ড আর পথচারীরা লম্বা রঙিন আলোর রেখা আর নরম মোশন ব্লারে পরিণত হবে। হালকা ঠান্ডা, সিনেমাটিক কালার গ্রেড আর অল্প ফিল্ম গ্রেইন যোগ করুন। ব্যক্তির মুখ, গায়ের রং, চুলের স্টাইল, পোশাক আর এক্সপ্রেশন একদম একই রাখুন। প্রত্যেক মানুষের মুখ, মুখের গঠন, বৈশিষ্ট্য, স্বাভাবিক ত্বকের রং ও পরিচয় হুবহু একই রাখুন; মুখ সুন্দর করা, আকৃতি বদলানো বা প্রতিস্থাপন করবেন না। মূল কম্পোজিশন বজায় রাখুন এবং মূল বিষয় যেন স্পষ্টভাবে চেনা যায়।",
+   "instruction_en": "Edit this photo to look like a slow-shutter night shot taken with on-camera flash. Keep the person crisp and clearly lit by a bright direct flash, and turn the background into a busy city street at night where car lights, signs and passers-by become long colourful light streaks and soft motion blur. Add a slightly cool, cinematic colour grade and a little film grain. Keep the person's face, skin tone, hairstyle, outfit and expression exactly the same.",
+   "instruction_bn": "এই ছবিটাকে এমনভাবে এডিট করুন যেন রাতে স্লো শাটারে ক্যামেরার ফ্ল্যাশ দিয়ে তোলা। ব্যক্তিকে উজ্জ্বল সরাসরি ফ্ল্যাশের আলোয় একদম স্পষ্ট রাখুন, আর পেছনটাকে রাতের ব্যস্ত শহরের রাস্তা বানিয়ে দিন যেখানে গাড়ির আলো, সাইনবোর্ড আর পথচারীরা লম্বা রঙিন আলোর রেখা আর নরম মোশন ব্লারে পরিণত হবে। হালকা ঠান্ডা, সিনেমাটিক কালার গ্রেড আর অল্প ফিল্ম গ্রেইন যোগ করুন। ব্যক্তির মুখ, গায়ের রং, চুলের স্টাইল, পোশাক আর এক্সপ্রেশন একদম একই রাখুন।",
+   "tags": [
+    "motion blur",
+    "night",
+    "flash",
+    "light trails",
+    "street"
+   ],
+   "identity_sensitive": true,
+   "is_popular": false,
+   "added_on": "2026-12-17",
+   "trend_note": "Slow-shutter 'night rush' motion blur edits, in Google's top Nano Banana trends of 2026 (Dec 11) and TechRepublic/eWeek Gemini trend list; motion blur portrait galleries on Dreamina and Carat"
+  },
+  {
+   "id": "feed_embroidery_hoop",
+   "name": "/EmbroideryHoopPortrait",
+   "title_en": "Embroidery Hoop Portrait",
+   "title_bn": "সুতার কাজের পোর্ট্রেট",
+   "category_id": "creative_effects",
+   "description_en": "Your photo stitched as colourful thread embroidery inside a wooden hoop",
+   "description_bn": "কাঠের ফ্রেমে রঙিন সুতায় সেলাই করা নকশার মতো আপনার ছবি",
+   "prompt_en": "Recreate this photo as a hand-stitched embroidery portrait. Render the person and a simple background with visible satin and cross stitches in colourful cotton thread on cream linen fabric, stretched inside a round wooden embroidery hoop. Show realistic thread texture, small knots and a needle with thread resting at the edge, photographed flat on a wooden table in soft daylight. Keep the person's face shape, features, skin tone and hairstyle clearly recognisable. Keep every person's face, facial structure, features, natural skin tone and identity exactly the same; do not beautify, reshape or replace the face. Keep the original composition and keep the main subject clearly recognisable.",
+   "prompt_bn": "এই ছবিটাকে হাতে সেলাই করা সুতার কাজের পোর্ট্রেট হিসেবে বানিয়ে দিন। ব্যক্তি আর সাধারণ একটা পটভূমি ক্রিম রঙের লিনেন কাপড়ে রঙিন সুতি সুতার স্যাটিন ও ক্রস স্টিচে ফুটিয়ে তুলুন, কাপড়টা একটা গোল কাঠের এমব্রয়ডারি ফ্রেমে টানটান করে আটকানো থাকবে। সুতার আসল টেক্সচার, ছোট ছোট গিঁট আর কিনারায় সুতাসহ একটা সুই রাখুন, আর পুরোটা দিনের নরম আলোয় কাঠের টেবিলে সমান করে রাখা অবস্থায় দেখান। ব্যক্তির মুখের গড়ন, চেহারার বৈশিষ্ট্য, গায়ের রং আর চুলের স্টাইল যেন স্পষ্টভাবে চেনা যায়। প্রত্যেক মানুষের মুখ, মুখের গঠন, বৈশিষ্ট্য, স্বাভাবিক ত্বকের রং ও পরিচয় হুবহু একই রাখুন; মুখ সুন্দর করা, আকৃতি বদলানো বা প্রতিস্থাপন করবেন না। মূল কম্পোজিশন বজায় রাখুন এবং মূল বিষয় যেন স্পষ্টভাবে চেনা যায়।",
+   "instruction_en": "Recreate this photo as a hand-stitched embroidery portrait. Render the person and a simple background with visible satin and cross stitches in colourful cotton thread on cream linen fabric, stretched inside a round wooden embroidery hoop. Show realistic thread texture, small knots and a needle with thread resting at the edge, photographed flat on a wooden table in soft daylight. Keep the person's face shape, features, skin tone and hairstyle clearly recognisable.",
+   "instruction_bn": "এই ছবিটাকে হাতে সেলাই করা সুতার কাজের পোর্ট্রেট হিসেবে বানিয়ে দিন। ব্যক্তি আর সাধারণ একটা পটভূমি ক্রিম রঙের লিনেন কাপড়ে রঙিন সুতি সুতার স্যাটিন ও ক্রস স্টিচে ফুটিয়ে তুলুন, কাপড়টা একটা গোল কাঠের এমব্রয়ডারি ফ্রেমে টানটান করে আটকানো থাকবে। সুতার আসল টেক্সচার, ছোট ছোট গিঁট আর কিনারায় সুতাসহ একটা সুই রাখুন, আর পুরোটা দিনের নরম আলোয় কাঠের টেবিলে সমান করে রাখা অবস্থায় দেখান। ব্যক্তির মুখের গড়ন, চেহারার বৈশিষ্ট্য, গায়ের রং আর চুলের স্টাইল যেন স্পষ্টভাবে চেনা যায়।",
+   "tags": [
+    "embroidery",
+    "cross stitch",
+    "craft",
+    "thread art",
+    "handmade"
+   ],
+   "identity_sensitive": true,
+   "is_popular": false,
+   "added_on": "2026-12-17",
+   "trend_note": "Craft-style looks (cross-stitch, embroidery) in Google's top Nano Banana trends of 2026 (Dec 11); embroidery portrait prompts on jaiportal, HitPaw and Carat"
+  },
+  {
+   "id": "feed_mini_me_cartoon",
+   "name": "/MiniMeCartoon",
+   "title_en": "Mini Cartoon Me",
+   "title_bn": "ছোট্ট কার্টুন আমি",
+   "category_id": "creative_effects",
+   "description_en": "A tiny cartoon version of you added into your real photo",
+   "description_bn": "আপনার আসল ছবিতে আপনারই ছোট্ট একটা কার্টুন রূপ যোগ করা",
+   "prompt_en": "Keep this photo exactly as it is and add a small, cute 3D cartoon version of the same person into the scene, about the size of a hand, for example sitting on their shoulder, standing on the table or waving from their palm. Give the cartoon the same hairstyle, outfit colours and a friendly expression, with big eyes and soft rounded shapes. Match its lighting and shadows to the photo so it looks naturally placed. Do not change the real person's face, body or the rest of the photo. Keep every person's face, facial structure, features, natural skin tone and identity exactly the same; do not beautify, reshape or replace the face. Keep the original composition and keep the main subject clearly recognisable.",
+   "prompt_bn": "এই ছবিটা যেমন আছে তেমনই রেখে, ছবিতে একই ব্যক্তির একটা ছোট, কিউট 3D কার্টুন রূপ যোগ করুন, আকারে মোটামুটি হাতের তালুর মতো—যেমন কাঁধে বসে আছে, টেবিলে দাঁড়িয়ে আছে বা হাতের তালু থেকে হাত নাড়ছে। কার্টুনটার চুলের স্টাইল আর পোশাকের রং একই রাখুন, বড় বড় চোখ, নরম গোলগাল গড়ন আর হাসিখুশি এক্সপ্রেশন দিন। আলো আর ছায়া ছবির সাথে মিলিয়ে দিন যাতে স্বাভাবিকভাবে বসানো মনে হয়। আসল ব্যক্তির মুখ, শরীর বা ছবির বাকি অংশ একদম বদলাবেন না। প্রত্যেক মানুষের মুখ, মুখের গঠন, বৈশিষ্ট্য, স্বাভাবিক ত্বকের রং ও পরিচয় হুবহু একই রাখুন; মুখ সুন্দর করা, আকৃতি বদলানো বা প্রতিস্থাপন করবেন না। মূল কম্পোজিশন বজায় রাখুন এবং মূল বিষয় যেন স্পষ্টভাবে চেনা যায়।",
+   "instruction_en": "Keep this photo exactly as it is and add a small, cute 3D cartoon version of the same person into the scene, about the size of a hand, for example sitting on their shoulder, standing on the table or waving from their palm. Give the cartoon the same hairstyle, outfit colours and a friendly expression, with big eyes and soft rounded shapes. Match its lighting and shadows to the photo so it looks naturally placed. Do not change the real person's face, body or the rest of the photo.",
+   "instruction_bn": "এই ছবিটা যেমন আছে তেমনই রেখে, ছবিতে একই ব্যক্তির একটা ছোট, কিউট 3D কার্টুন রূপ যোগ করুন, আকারে মোটামুটি হাতের তালুর মতো—যেমন কাঁধে বসে আছে, টেবিলে দাঁড়িয়ে আছে বা হাতের তালু থেকে হাত নাড়ছে। কার্টুনটার চুলের স্টাইল আর পোশাকের রং একই রাখুন, বড় বড় চোখ, নরম গোলগাল গড়ন আর হাসিখুশি এক্সপ্রেশন দিন। আলো আর ছায়া ছবির সাথে মিলিয়ে দিন যাতে স্বাভাবিকভাবে বসানো মনে হয়। আসল ব্যক্তির মুখ, শরীর বা ছবির বাকি অংশ একদম বদলাবেন না।",
+   "tags": [
+    "mini me",
+    "cartoon",
+    "3d",
+    "cute",
+    "fun"
+   ],
+   "identity_sensitive": true,
+   "is_popular": false,
+   "added_on": "2026-12-17",
+   "trend_note": "'Real-world cartoons' (a mini cartoon you inside your photo) in Google's top Nano Banana trends of 2026 (Dec 11); mini-me prompts on media.io and Magic Hour"
   }
  ]
 }
