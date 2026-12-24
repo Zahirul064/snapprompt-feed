@@ -1,8 +1,8 @@
 {
  "format": "snapprompt-feed",
  "format_version": 1,
- "feed_version": 6,
- "updated_at": "2026-12-17",
+ "feed_version": 7,
+ "updated_at": "2026-12-24",
  "commands": [
   {
    "id": "feed_toy_figure_box",
@@ -735,6 +735,78 @@
    "is_popular": false,
    "added_on": "2026-12-17",
    "trend_note": "'Real-world cartoons' (a mini cartoon you inside your photo) in Google's top Nano Banana trends of 2026 (Dec 11); mini-me prompts on media.io and Magic Hour"
+  },
+  {
+   "id": "feed_bw_name_portrait",
+   "name": "/BWNamePortrait",
+   "title_en": "B&W Name Portrait",
+   "title_bn": "নামসহ সাদাকালো পোর্ট্রেট",
+   "category_id": "social_media",
+   "description_en": "A black-and-white studio portrait of you with your name in clean white letters",
+   "description_bn": "আপনার নাম সাদা অক্ষরে লেখা, স্টুডিও স্টাইলের সাদাকালো পোর্ট্রেট",
+   "prompt_en": "Turn this photo into an elegant black-and-white studio portrait of the same person on a plain deep-black background, with the head turned slightly and looking back over the shoulder towards the camera. Use soft, dramatic side lighting that shapes the face, rich tones and a little fine grain, and keep the person's own clothing, shown in dark tones. Near the bottom or one side of the frame, write the name I type after this prompt in thin, evenly spaced white capital letters with a short fine line under it; if no name is given, leave the text space empty. Keep the lettering clean, small and correctly spelled. Keep every person's face, facial structure, features, natural skin tone and identity exactly the same; do not beautify, reshape or replace the face. Keep the main subject sharp and well placed inside the frame, with no important part cropped out.",
+   "prompt_bn": "এই ছবিটাকে একই ব্যক্তির একটা সুন্দর সাদাকালো স্টুডিও পোর্ট্রেটে রূপ দিন, পেছনে একদম গাঢ় কালো সাধারণ ব্যাকগ্রাউন্ড; মাথা একটু ঘোরানো, কাঁধের ওপর দিয়ে পেছন ফিরে ক্যামেরার দিকে তাকিয়ে আছে। পাশ থেকে নরম কিন্তু নাটকীয় আলো দিন যাতে মুখের গড়ন ফুটে ওঠে, গভীর টোন আর হালকা গ্রেইন রাখুন, আর ব্যক্তির নিজের পোশাকই রাখুন, গাঢ় টোনে। ফ্রেমের নিচের দিকে বা এক পাশে, এই প্রম্পটের পরে আমি যে নাম লিখব সেটা চিকন, সমান ফাঁকে সাজানো সাদা ক্যাপিটাল অক্ষরে লিখুন, নিচে ছোট একটা সরু দাগসহ; কোনো নাম না দিলে লেখার জায়গাটা ফাঁকা রাখুন। লেখা যেন পরিষ্কার, ছোট আর বানান নির্ভুল হয়। প্রত্যেক মানুষের মুখ, মুখের গঠন, বৈশিষ্ট্য, স্বাভাবিক ত্বকের রং ও পরিচয় হুবহু একই রাখুন; মুখ সুন্দর করা, আকৃতি বদলানো বা প্রতিস্থাপন করবেন না। মূল বিষয় শার্প ও ফ্রেমের ভেতরে ভালো জায়গায় রাখুন; কোনো গুরুত্বপূর্ণ অংশ যেন কাটা না পড়ে।",
+   "instruction_en": "Turn this photo into an elegant black-and-white studio portrait of the same person on a plain deep-black background, with the head turned slightly and looking back over the shoulder towards the camera. Use soft, dramatic side lighting that shapes the face, rich tones and a little fine grain, and keep the person's own clothing, shown in dark tones. Near the bottom or one side of the frame, write the name I type after this prompt in thin, evenly spaced white capital letters with a short fine line under it; if no name is given, leave the text space empty. Keep the lettering clean, small and correctly spelled.",
+   "instruction_bn": "এই ছবিটাকে একই ব্যক্তির একটা সুন্দর সাদাকালো স্টুডিও পোর্ট্রেটে রূপ দিন, পেছনে একদম গাঢ় কালো সাধারণ ব্যাকগ্রাউন্ড; মাথা একটু ঘোরানো, কাঁধের ওপর দিয়ে পেছন ফিরে ক্যামেরার দিকে তাকিয়ে আছে। পাশ থেকে নরম কিন্তু নাটকীয় আলো দিন যাতে মুখের গড়ন ফুটে ওঠে, গভীর টোন আর হালকা গ্রেইন রাখুন, আর ব্যক্তির নিজের পোশাকই রাখুন, গাঢ় টোনে। ফ্রেমের নিচের দিকে বা এক পাশে, এই প্রম্পটের পরে আমি যে নাম লিখব সেটা চিকন, সমান ফাঁকে সাজানো সাদা ক্যাপিটাল অক্ষরে লিখুন, নিচে ছোট একটা সরু দাগসহ; কোনো নাম না দিলে লেখার জায়গাটা ফাঁকা রাখুন। লেখা যেন পরিষ্কার, ছোট আর বানান নির্ভুল হয়।",
+   "tags": [
+    "black and white",
+    "name",
+    "portrait",
+    "studio",
+    "profile picture"
+   ],
+   "identity_sensitive": true,
+   "is_popular": false,
+   "added_on": "2026-12-24",
+   "trend_note": "Black-and-white portrait with your name trend (ChatGPT/Gemini) on TikTok, Instagram and Facebook, mid-Dec 2026; The Tab (Dec 15), Kapwing (Dec 14), MakeViral (posts from Dec 12)"
+  },
+  {
+   "id": "feed_candy_cane_portrait",
+   "name": "/CandyCanePortrait",
+   "title_en": "Candy Cane Portrait",
+   "title_bn": "ক্যান্ডি কেন পোর্ট্রেট",
+   "category_id": "creative_effects",
+   "description_en": "A bright festive studio portrait with giant red-and-white candy canes",
+   "description_bn": "বড় বড় লাল-সাদা ক্যান্ডি কেন দিয়ে সাজানো উজ্জ্বল উৎসবের স্টুডিও পোর্ট্রেট",
+   "prompt_en": "Place the same person in a cheerful holiday studio set with a soft blush-pink or creamy white backdrop, surrounded by oversized red-and-white striped candy canes, peppermint swirls, a few pink and silver ornaments and light falling snow. Let them lean on or hold one big candy cane in a relaxed, happy pose, wearing a modest festive outfit in red, white or soft pink (such as a knit sweater or velvet top). Use bright, even studio lighting with a gentle glow, clean colours and a polished holiday-card finish. Keep every person's face, facial structure, features, natural skin tone and identity exactly the same; do not beautify, reshape or replace the face. Keep the original composition and keep the main subject clearly recognisable.",
+   "prompt_bn": "একই ব্যক্তিকে একটা হাসিখুশি উৎসবের স্টুডিও সেটে বসান—পেছনে হালকা গোলাপি বা ক্রিম-সাদা ব্যাকড্রপ, চারপাশে বিশাল লাল-সাদা ডোরাকাটা ক্যান্ডি কেন, পেপারমিন্টের প্যাঁচানো ক্যান্ডি, কয়েকটা গোলাপি ও রুপালি অর্নামেন্ট আর হালকা ঝরে পড়া তুষার। তিনি যেন একটা বড় ক্যান্ডি কেনে হেলান দিয়ে বা হাতে ধরে আরামদায়ক, খুশি ভঙ্গিতে থাকেন, পরনে লাল, সাদা বা হালকা গোলাপি রঙের শালীন উৎসবের পোশাক (যেমন উলের সোয়েটার বা ভেলভেটের টপ)। উজ্জ্বল, সমান স্টুডিও আলো, হালকা আভা, পরিষ্কার রং আর ঝকঝকে হলিডে কার্ডের মতো ফিনিশ দিন। প্রত্যেক মানুষের মুখ, মুখের গঠন, বৈশিষ্ট্য, স্বাভাবিক ত্বকের রং ও পরিচয় হুবহু একই রাখুন; মুখ সুন্দর করা, আকৃতি বদলানো বা প্রতিস্থাপন করবেন না। মূল কম্পোজিশন বজায় রাখুন এবং মূল বিষয় যেন স্পষ্টভাবে চেনা যায়।",
+   "instruction_en": "Place the same person in a cheerful holiday studio set with a soft blush-pink or creamy white backdrop, surrounded by oversized red-and-white striped candy canes, peppermint swirls, a few pink and silver ornaments and light falling snow. Let them lean on or hold one big candy cane in a relaxed, happy pose, wearing a modest festive outfit in red, white or soft pink (such as a knit sweater or velvet top). Use bright, even studio lighting with a gentle glow, clean colours and a polished holiday-card finish.",
+   "instruction_bn": "একই ব্যক্তিকে একটা হাসিখুশি উৎসবের স্টুডিও সেটে বসান—পেছনে হালকা গোলাপি বা ক্রিম-সাদা ব্যাকড্রপ, চারপাশে বিশাল লাল-সাদা ডোরাকাটা ক্যান্ডি কেন, পেপারমিন্টের প্যাঁচানো ক্যান্ডি, কয়েকটা গোলাপি ও রুপালি অর্নামেন্ট আর হালকা ঝরে পড়া তুষার। তিনি যেন একটা বড় ক্যান্ডি কেনে হেলান দিয়ে বা হাতে ধরে আরামদায়ক, খুশি ভঙ্গিতে থাকেন, পরনে লাল, সাদা বা হালকা গোলাপি রঙের শালীন উৎসবের পোশাক (যেমন উলের সোয়েটার বা ভেলভেটের টপ)। উজ্জ্বল, সমান স্টুডিও আলো, হালকা আভা, পরিষ্কার রং আর ঝকঝকে হলিডে কার্ডের মতো ফিনিশ দিন।",
+   "tags": [
+    "christmas",
+    "candy cane",
+    "festive",
+    "studio",
+    "holiday"
+   ],
+   "identity_sensitive": true,
+   "is_popular": false,
+   "added_on": "2026-12-24",
+   "trend_note": "Candy cane studio portrait, ChatGPT/Gemini Christmas trend back on TikTok & Instagram for Christmas 2026; entri.app (updated Dec 14), 4DDiG (updated Dec 15), HitPaw (Nov 17), The Tab (2025 origin)"
+  },
+  {
+   "id": "feed_christmas_tree_hat",
+   "name": "/ChristmasTreeHat",
+   "title_en": "Christmas Tree Hat",
+   "title_bn": "ক্রিসমাস ট্রি টুপি",
+   "category_id": "creative_effects",
+   "description_en": "A tiny glowing Christmas tree worn on your head like a fun hat",
+   "description_bn": "মাথায় মজার টুপির মতো পরা ছোট্ট আলো-ঝলমলে ক্রিসমাস ট্রি",
+   "prompt_en": "Keep this photo as it is and add a small decorated Christmas tree sitting on top of the person's head like a fun hat, with tiny warm fairy lights, little baubles, a ribbon bow and a gold star on top. Make it sit naturally on the hair, at a size that suits the head, with the lights casting a soft warm glow on the hair and forehead. Optionally add a few gentle snowflakes in the air. Keep the person's pose, clothing and background the same. Keep every person's face, facial structure, features, natural skin tone and identity exactly the same; do not beautify, reshape or replace the face. Keep the original composition and keep the main subject clearly recognisable.",
+   "prompt_bn": "এই ছবিটা যেমন আছে তেমন রেখে, ব্যক্তির মাথার ওপর মজার টুপির মতো একটা ছোট সাজানো ক্রিসমাস ট্রি বসিয়ে দিন—তাতে ছোট ছোট উষ্ণ আলোর মালা, ছোট বল-অর্নামেন্ট, একটা ফিতার বো আর চূড়ায় সোনালি তারা থাকবে। গাছটা যেন চুলের ওপর স্বাভাবিকভাবে বসে আর মাথার মাপের সাথে মানানসই হয়, আর আলোর নরম উষ্ণ আভা যেন চুল ও কপালে পড়ে। চাইলে বাতাসে হালকা কয়েকটা তুষারকণা যোগ করুন। ব্যক্তির ভঙ্গি, পোশাক আর ব্যাকগ্রাউন্ড একই রাখুন। প্রত্যেক মানুষের মুখ, মুখের গঠন, বৈশিষ্ট্য, স্বাভাবিক ত্বকের রং ও পরিচয় হুবহু একই রাখুন; মুখ সুন্দর করা, আকৃতি বদলানো বা প্রতিস্থাপন করবেন না। মূল কম্পোজিশন বজায় রাখুন এবং মূল বিষয় যেন স্পষ্টভাবে চেনা যায়।",
+   "instruction_en": "Keep this photo as it is and add a small decorated Christmas tree sitting on top of the person's head like a fun hat, with tiny warm fairy lights, little baubles, a ribbon bow and a gold star on top. Make it sit naturally on the hair, at a size that suits the head, with the lights casting a soft warm glow on the hair and forehead. Optionally add a few gentle snowflakes in the air. Keep the person's pose, clothing and background the same.",
+   "instruction_bn": "এই ছবিটা যেমন আছে তেমন রেখে, ব্যক্তির মাথার ওপর মজার টুপির মতো একটা ছোট সাজানো ক্রিসমাস ট্রি বসিয়ে দিন—তাতে ছোট ছোট উষ্ণ আলোর মালা, ছোট বল-অর্নামেন্ট, একটা ফিতার বো আর চূড়ায় সোনালি তারা থাকবে। গাছটা যেন চুলের ওপর স্বাভাবিকভাবে বসে আর মাথার মাপের সাথে মানানসই হয়, আর আলোর নরম উষ্ণ আভা যেন চুল ও কপালে পড়ে। চাইলে বাতাসে হালকা কয়েকটা তুষারকণা যোগ করুন। ব্যক্তির ভঙ্গি, পোশাক আর ব্যাকগ্রাউন্ড একই রাখুন।",
+   "tags": [
+    "christmas",
+    "tree",
+    "hat",
+    "fun",
+    "holiday"
+   ],
+   "identity_sensitive": true,
+   "is_popular": false,
+   "added_on": "2026-12-24",
+   "trend_note": "AI Christmas tree hairstyle / tree hat edits (#AIChristmasTreeHair) on TikTok & Instagram Reels, Christmas 2026; Filmora trending topic (Dec 2026), Media.io Christmas tree hairstyle effect"
   }
  ]
 }
